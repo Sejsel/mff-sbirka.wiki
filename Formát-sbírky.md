@@ -1,0 +1,1 @@
+Sbírka se nachází v souboru `sbirka.json` a je ve formátu, který se zde brzy objeví.
